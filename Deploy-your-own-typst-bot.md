@@ -48,6 +48,12 @@ Next, you will push the built image to GCR. This makes the image available to yo
     docker tag typst-bot gcr.io/[PROJECT_ID]/typst-bot:latest
     ```
 
+    Note: the `[PROJECT_ID]` can be found on the GCP console.
+
+    ![gcp_proj_ID](https://github.com/user-attachments/assets/e0afc88f-ce45-49b4-9150-d9a839f6c8d1)
+
+    
+
 3.  **Push the Image:**
     Push the tagged image to your GCR repository.
 
