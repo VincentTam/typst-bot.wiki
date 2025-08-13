@@ -31,15 +31,25 @@ cd typst-bot
 
 ### Step 2: Configure Your Bot Token
 
-You need to provide your `DISCORD_TOKEN` to the bot. The easiest and most secure way is to create a `.env` file.
+You need to provide your `DISCORD_TOKEN` to the bot. This must be done by creating a file named `.env` in the root of the `typst-bot` repository.
 
-Create the file and add your token:
+1.  From the `typst-bot` directory, use the `cat` command to create the file securely.
 
-```bash
-echo "DISCORD_TOKEN=\"YOUR_DISCORD_BOT_TOKEN\"" > .env
-```
+    ```bash
+    cat > .env
+    ```
 
-**Important:** Replace `YOUR_DISCORD_BOT_TOKEN` with the actual token you copied from the Discord Developer Portal.
+2.  After running the command, your terminal will be ready for input. Type the following line and press **Enter**:
+
+    ```
+    DISCORD_TOKEN="YOUR_DISCORD_BOT_TOKEN"
+    ```
+
+    **Important:** Replace `YOUR_DISCORD_BOT_TOKEN` with the actual token you copied from the Discord Developer Portal.
+
+3.  After the line, press **Ctrl + D** to save the file and exit the input mode.
+
+This method ensures your token is never stored in your command history.
 
 ### Step 3: Set Secure Permissions for the Token
 
