@@ -108,5 +108,3 @@ docker ps
 # View the container logs
 docker logs typst-bot
 ```
-
-**Note on Stability:** To prevent future connection issues, consider promoting your VM's external IP to a static address in the GCP Console. This ensures the IP address never changes, making it easier to connect consistently.
