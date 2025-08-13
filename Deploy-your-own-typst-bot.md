@@ -1,14 +1,16 @@
 # Deploy your own typst Bot on Google Cloud Platform
 
-This guide outlines the steps to build and deploy the `typst-bot` Docker container on a Google Cloud Platform (GCP) e2 virtual machine (VM). This approach uses Docker and GCR to efficiently manage the application without needing to rebuild on the less powerful VM.
+This guide outlines the steps to build and deploy the `typst-bot` Docker container on a Google Cloud Platform (GCP) e2 virtual machine (VM). This approach uses Docker and GCR to efficiently manage the application without needing to rebuild slowly on the less powerful VM.
 
 ## Prerequisites
 
-  * A GCP Project with billing enabled.
-  * The [Google Cloud CLI](https://cloud.google.com/sdk/docs/install) installed on your local machine.
-  * [Docker](https://docs.docker.com/get-docker/) installed on your local machine and on your GCP e2 VM.
-  * An active GCP e2 VM instance.
-  * Your [Discord app token](https://youtu.be/gRhUL8zBc5w).
+  * Your Discord app token.  If you don't have one, you may want to see this [YouTube tutorial on how to get Discord app token](https://youtu.be/gRhUL8zBc5w).
+  * A [GCP Project with billing enabled](https://youtu.be/maFV-fZA6To).
+  * An active GCP e2 VM instance.  If you don't have one, you may want to see this [YouTube tutorial on how to create one](https://youtu.be/g2Il8cxNv18).
+  * The [Google Cloud CLI](https://cloud.google.com/sdk/docs/install) installed on your local machine (from which you access your VM, and for docker upload configurations).
+  * [Docker](https://docs.docker.com/get-docker/) installed
+    * on your local machine (for local Docker image build & upload to Google Container Registry (GCR)), and
+    * on your GCP e2 VM (which pulls the Docker image from GCR and runs it).
 
 -----
 ## Procedure
