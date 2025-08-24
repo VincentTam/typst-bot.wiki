@@ -123,7 +123,7 @@ Now that the image is in GCR, you will connect to your remote VM, pull the image
 
     1. Log in to your remote VM again.
     2. Change directory to `~/typst-bot`.
-    3. Replace `build: .` with `image: gcr.io/[PROJECT_ID]/typst-bot:latest` (because we are running from the image that we've just pushed to GCR, instead of building the image).
+    3. In `docker-compose.yml`, replace `build: .` with `image: gcr.io/[PROJECT_ID]/typst-bot:latest` (because we are running from the image that we've just pushed to GCR, instead of building the image).
 
 5.  **Run the Container:**
     Finally, run the container in detached mode.
